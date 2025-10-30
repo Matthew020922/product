@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Storyboard Generator-运镜",
+  "description": "Generate a 15-second ad storyboard from a subject image and a theme description. Uses Gemini to create a script and generate 6 visual frames, which you can then edit with text prompts.",
+  "requestFramePermissions": []
+}
